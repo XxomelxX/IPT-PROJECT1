@@ -10,7 +10,9 @@ class ProductController extends Controller
 {
     public function index()
     {
-        $products = Product::with('category')->paginate(10);
+        $products = Product::with(['category' => function ($query) {
+            $query->withTrashed(); // Include soft deleted categories
+        }])->paginate(10);
         return view('products.index', compact('products'));
     }
 
@@ -22,6 +24,9 @@ class ProductController extends Controller
 
     public function show(Product $product)
     {
+        $product->load(['category' => function ($query) {
+            $query->withTrashed();
+        }]);
         return view('products.show', compact('product'));
     }
 
@@ -43,6 +48,9 @@ class ProductController extends Controller
 
     public function edit(Product $product)
     {
+        $product->load(['category' => function ($query) {
+            $query->withTrashed();
+        }]);
         $categories = Category::all();
         return view('products.edit', compact('product', 'categories'));
     }

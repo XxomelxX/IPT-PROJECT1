@@ -358,7 +358,7 @@
 <div class="app-shell">
     <header>
         <div class="topbar">
-            <div class="brand">Product Manager</div>
+            <div class="brand">Product Management</div>
             <nav>
                 <ul>
                     <li><a href="/" class="{{ request()->is('/') ? 'active' : '' }}">Dashboard</a></li>

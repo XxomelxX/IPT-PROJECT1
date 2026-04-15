@@ -5,7 +5,7 @@
 @section('content')
     <style>
         .dashboard-header {
-            background: linear-gradient(135deg, #06b6d4, #0891b2);
+            background: linear-gradient(135deg, #1e1eb165, #b7f00d);
             padding: 32px 28px;
             border-radius: 20px;
             margin-bottom: 32px;
@@ -35,8 +35,8 @@
             gap: 18px;
         }
         .stat-card {
-            background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(8, 145, 178, 0.08));
-            border: 2px solid rgba(6, 182, 212, 0.3);
+            background: linear-gradient(135deg, rgba(18, 17, 13, 0.1), rgba(8, 145, 178, 0.08));
+            border: 2px solid rgba(24, 176, 16, 0.3);
             border-radius: 16px;
             padding: 24px;
             backdrop-filter: blur(10px);

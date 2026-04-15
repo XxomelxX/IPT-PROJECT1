@@ -6,7 +6,6 @@
     <div class="page-header">
         <div>
             <h1>Edit Category</h1>
-            <p>Change the category name or description and save. The form is kept simple so there is no confusion.</p>
         </div>
         <div class="toolbar">
             <a href="/categories" class="button secondary">Back to Categories</a>
@@ -27,7 +26,6 @@
             <div class="form-group">
                 <label for="description">Description</label>
                 <textarea id="description" name="description">{{ old('description', $category->description) }}</textarea>
-                <span class="field-note">Optional. Keep it short so the category is easy to identify.</span>
                 @error('description') <span class="field-note" style="color: #fb7185;">{{ $message }}</span> @enderror
             </div>
 

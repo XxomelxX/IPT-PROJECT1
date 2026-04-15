@@ -121,7 +121,7 @@
     <div class="stats-row">
         <div class="stat-box">
             <div class="stat-label">Category</div>
-            <span class="category-badge">{{ $product->category->name }}</span>
+            <span class="category-badge">{{ $product->category ? $product->category->name : 'Category Deleted' }}</span>
         </div>
         <div class="stat-box">
             <div class="stat-label">Price</div>
@@ -142,7 +142,7 @@
             </tr>
             <tr style="border-bottom: 1px solid rgba(6, 182, 212, 0.2);">
                 <td style="padding: 12px 0; font-weight: 600; color: #a5f3fc;">Category</td>
-                <td style="padding: 12px 0; text-align: right;">{{ $product->category->name }}</td>
+                <td style="padding: 12px 0; text-align: right;">{{ $product->category ? $product->category->name : 'Category Deleted' }}</td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(6, 182, 212, 0.2);">
                 <td style="padding: 12px 0; font-weight: 600; color: #a5f3fc;">Price</td>

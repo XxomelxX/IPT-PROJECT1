@@ -6,7 +6,6 @@
     <div class="page-header">
         <div>
             <h1>Add Product</h1>
-            <p>Fill in the product details and select the category. The entire form is designed to be easy to follow.</p>
         </div>
         <div class="toolbar">
             <a href="/products" class="button secondary">Back to Products</a>

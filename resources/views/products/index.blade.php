@@ -5,7 +5,7 @@
 @section('content')
     <style>
         .products-header {
-            background: linear-gradient(135deg, #06b6d4, #0891b2);
+            background: linear-gradient(135deg, #1c5e31, #0891b2);
             padding: 28px 24px;
             border-radius: 20px;
             margin-bottom: 24px;
@@ -157,7 +157,7 @@
                     @foreach($products as $product)
                         <tr>
                             <td class="product-name">{{ $product->name }}</td>
-                            <td><span class="product-category">{{ $product->category->name }}</span></td>
+                            <td><span class="product-category">{{ $product->category ? $product->category->name : 'Category Deleted' }}</span></td>
                             <td class="product-price">${{ number_format($product->price, 2) }}</td>
                             <td>{{ $product->stock }} pcs</td>
                             <td style="text-align:right;">
